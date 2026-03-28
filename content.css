@@ -1,0 +1,24 @@
+#cursor-ruler-horizontal,
+#cursor-ruler-vertical {
+  position: fixed;
+  pointer-events: none;
+  z-index: 2147483647;
+  background: rgba(37, 37, 37, 0.15);
+  display: none;
+}
+
+#cursor-ruler-horizontal {
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 20px;
+  margin-top: -10px;
+}
+
+#cursor-ruler-vertical {
+  left: 0;
+  top: 0;
+  width: 20px;
+  height: 100vh;
+  margin-left: -10px;
+}
